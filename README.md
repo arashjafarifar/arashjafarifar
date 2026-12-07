@@ -32,7 +32,7 @@ GitHub is where I share the technical side of that work: practical implementatio
 
 ## Writing & professional work
 
-- **[jafarifar.com](https://jafarifar.com)** — Portfolio, case studies and insights
+- **[jafarifar.com](https://jafarifar.com/?utm_source=github&utm_medium=referral&utm_campaign=personal_brand&utm_content=profile_readme)** — Portfolio, case studies and insights
 - **[Measured Growth](https://arashjafarifar.substack.com)** — Research-informed perspectives on marketing and business decisions
 - **[LinkedIn](https://www.linkedin.com/in/arashjafarifar/)** — Marketing perspectives and professional discussions
 - **Email:** [arash@jafarifar.com](mailto:arash@jafarifar.com)
