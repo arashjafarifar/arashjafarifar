@@ -1,28 +1,42 @@
-# Hi there, I'm Arash Jafarifar
+# Hi, I'm Arash Jafarifar.
 
-**Performance Marketing & Growth Manager** with 10+ years of experience across paid acquisition, measurement infrastructure, and experimentation.
+**Performance & Growth Marketing Manager**
 
-I focus on the intersection of **paid media economics**, **server-side analytics**, and **behavioural economics**—building clean conversion pipelines so ad algorithms optimise on verified outcomes rather than noisy browser events.
+Marketing Strategy · Behavioural Economics · Growth · Measurement
 
----
+I approach marketing as a business discipline, not simply a collection of channels, campaigns or tools.
 
-#### Featured Repositories
+With 11 years of professional experience across higher education, EdTech, e-commerce and SaaS, my work brings together marketing strategy, business management, behavioural economics, data and technology.
 
-- **[gtm-recipes](https://github.com/arashjafarifar/gtm-recipes)** — Tested Google Tag Manager solutions for real measurement problems. Each recipe covers the problem, the fix, and how to verify it.
-- **[ads-audit-tools](https://github.com/arashjafarifar/ads-audit-tools)** — Deterministic, no-LLM Python scripts for auditing Google Ads, Meta, and LinkedIn CSV exports.
-
----
-
-#### Core Stack
-
-- **Paid Acquisition:** Google Ads, Meta Ads, LinkedIn Ads, Microsoft Advertising
-- **Measurement & Governance:** GTM (Web & Server-Side), GA4, Meta & LinkedIn CAPI, Google Consent Mode v2
-- **Analytics & Automation:** Looker Studio, Power BI, SQL, Python, n8n, Cloudflare Workers
+GitHub is where I share the technical side of that work: practical implementations, reusable tools and measurement solutions.
 
 ---
 
-#### Live Sandbox & Writing
+## Featured repositories
 
-- **Website:** [jafarifar.com](https://jafarifar.com) — Edge-hosted Astro + Cloudflare Workers sandbox with server-verified `dataLayer` events, Consent Mode v2, and 98 Mobile / 100 Desktop PageSpeed.
-- **LinkedIn:** [linkedin.com/in/arashjafarifar](https://www.linkedin.com/in/arashjafarifar/)
+- **[gtm-recipes](https://github.com/arashjafarifar/gtm-recipes)** — Practical Google Tag Manager solutions for real-world measurement challenges, including implementation and verification procedures.
+  - GTM · GA4 · DataLayer · Consent Management
+- **[ads-audit-tools](https://github.com/arashjafarifar/ads-audit-tools)** — Deterministic Python scripts for auditing advertising data, identifying inconsistencies and supporting performance marketing analysis.
+  - Python · Paid Media · Data Analysis
+
+---
+
+## Technical expertise
+
+- **Marketing Measurement:** GTM · Server-side GTM · GA4 · CAPI · DataLayer Architecture · Consent Mode
+- **Analytics & Automation:** SQL · Python · Power BI · Looker Studio · n8n
+- **Paid Acquisition:** Google Ads · Meta Ads · LinkedIn Ads · Microsoft Advertising
+- **Web & Infrastructure:** Astro · Cloudflare Workers
+
+---
+
+## Writing & professional work
+
+- **[jafarifar.com](https://jafarifar.com)** — Portfolio, case studies and insights
+- **[Measured Growth](https://arashjafarifar.substack.com)** — Research-informed perspectives on marketing and business decisions
+- **[LinkedIn](https://www.linkedin.com/in/arashjafarifar/)** — Marketing perspectives and professional discussions
 - **Email:** [arash@jafarifar.com](mailto:arash@jafarifar.com)
+
+---
+
+*Context before prescription.*
